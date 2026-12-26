@@ -69,8 +69,8 @@ A new database has no projects. Add them in Manage Projects. Sample images are i
 | --- | --- |
 | Add a project, and it appears on the public portfolio | Passed |
 | Edit a project, and the change is saved | Passed |
-| Delete a project, and it is removed from the public portfolio | Not yet checked |
+| Delete a project, and it is removed from the public portfolio | Passed |
 | Submit without a title, and a validation message shows | Passed |
 | Signed-out visitor is sent to the login page | Passed |
 | Signed-in non-owner gets 403 | Passed |
-| Layout works at phone and desktop widths | Not yet checked |
+| Layout works at phone and desktop widths | Passed |
